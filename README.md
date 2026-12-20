@@ -3,10 +3,10 @@
 
   # 🌌 The Alpha Skills Suite
 
-  **144 Elite AI Agent Skills for Quant Trading, Market Intelligence, and Creative Production**
+  **145 Elite AI Agent Skills for Quant Trading, Market Intelligence, and Creative Production**
 
   [![Stars](https://img.shields.io/github/stars/mphinance/alpha-skills?style=for-the-badge&color=00e5ff)](https://github.com/mphinance/alpha-skills/stargazers)
-  [![Skills](https://img.shields.io/badge/Agent_Skills-144-ff007f?style=for-the-badge)](#)
+  [![Skills](https://img.shields.io/badge/Agent_Skills-145-ff007f?style=for-the-badge)](#)
   [![Optimized](https://img.shields.io/badge/Optimized_For-Claude_%7C_Gemini-8a2be2?style=for-the-badge)](#)
   [![License](https://img.shields.io/badge/License-MIT-39ff14?style=for-the-badge)](#)
 
@@ -286,6 +286,7 @@ edge-hint-extractor -> edge-concept-synthesizer -> edge-strategy-designer
 | [mental-model-evaluator](skills/mental-model-evaluator/) | Runs plans through Inversion, First Principles, Second-Order thinking. | - |
 | [grill-me](skills/grill-me/) | Relentless interview until the decision tree is fully mapped. | - |
 | [grill-with-docs](skills/grill-with-docs/) | Grill session that challenges plans against the domain model and updates docs. | - |
+| [design-interview](skills/design-interview/) | Interviews you about a half-built design in dependency order, by voice or in batches of five, and returns a six-section decision memo a builder can work from. | - |
 | [caveman](skills/caveman/) | Ultra-compressed communication mode. Cuts token usage by ~75%. | - |
 | [future-predictor](skills/future-predictor/) | Generates structured predictions and scenario forecasts. | - |
 
